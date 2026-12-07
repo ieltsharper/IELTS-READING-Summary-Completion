@@ -29,7 +29,7 @@
   .highlight-toolbar span{font-size:.85rem;color:var(--muted);}
   .swatch{width:24px;height:24px;border-radius:50%;cursor:pointer;border:2px solid transparent;}
   .swatch.active{border-color:#1c1917;}
-  .exercise-nav{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:16px;}
+  .exercise-nav{display:flex;gap:8px;position:sticky;bottom:0;z-index:20;background:#fff;border-top:1px solid var(--border);padding:10px 12px;margin:16px -12px 0;overflow-x:auto;box-shadow:0 -2px 8px rgba(0,0,0,.06);}.exercise-nav button{flex:none;}
   .exercise-nav button{padding:8px 14px;border-radius:20px;border:1px solid var(--border);background:#fff;cursor:pointer;font-size:.85rem;}
   .exercise-nav button.active{background:var(--primary);color:#fff;border-color:var(--primary);}
   .split{display:flex;gap:20px;align-items:flex-start;}
@@ -109,7 +109,6 @@
 
   <div id="examScreen" class="hidden">
     <div class="progress-bar"><div class="progress-bar-fill" id="progressFill" style="width:0%"></div></div>
-    <div class="exercise-nav" id="exerciseNav"></div>
 
     <div class="highlight-toolbar">
       <button class="btn-secondary" id="clearHlBtn" style="padding:6px 12px;font-size:.8rem;border-radius:6px;">Clear highlights (this passage)</button>
@@ -126,6 +125,8 @@
       <button class="btn" id="nextBtn">Next</button>
       <button class="btn" id="submitBtn" style="display:none;background:var(--success);">Submit and See Score</button>
     </div>
+
+    <div class="exercise-nav" id="exerciseNav"></div>
   </div>
 
   <div id="scoreScreen" class="hidden card">
